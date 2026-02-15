@@ -119,10 +119,6 @@ npm start
 
 The project is deployed and available at: **[https://fitnessgym.dawidolko.pl](https://fitnessgym.dawidolko.pl)**
 
-## 🖼️ Preview
-
-[<img src="src/assets/fitnessgym.dawidolko.pl_.png" width="80%" alt="FitnessGym Website Preview"/>](src/assets/fitnessgym.dawidolko.pl_.png)
-
 ## 🤝 Contributing
 
 Contributions are highly welcomed! Here's how you can help:
