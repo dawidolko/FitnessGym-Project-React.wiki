@@ -1,69 +1,37 @@
-# FitnessGym Project React
+# FitnessGym
 
-[![Build](https://img.shields.io/github/actions/workflow/status/dawidolko/FitnessGym-Project-React/Build.yml?label=build&logo=github)](https://github.com/dawidolko/FitnessGym-Project-React/actions)
-[![License](https://img.shields.io/github/license/dawidolko/FitnessGym-Project-React)](https://github.com/dawidolko/FitnessGym-Project-React/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/dawidolko/FitnessGym-Project-React?style=social)](https://github.com/dawidolko/FitnessGym-Project-React/stargazers)
+FitnessGym is a demo gym website with a small shop, built with React 18, React Router 6 and Sass. It has seven pages, a blog with six articles, and a cart that is saved in `localStorage`. There is no backend; forms and checkout only show a confirmation.
 
-## Overview
+The production build is prerendered to static HTML for every route and published to GitHub Pages.
 
-A modern fitness gym website built with React, featuring class schedules, trainer profiles, membership plans, and interactive booking functionality. This single-page application provides a comprehensive platform for gym members and potential clients to explore services, book classes, and manage their fitness journey.
+**Live demo:** https://fitnessgym.dawidolko.pl
 
-### Key Features
+## Features
 
-- 🏋️ **Class Schedule** - Interactive timetable with filtering options
-- 👥 **Trainer Profiles** - Detailed information about gym instructors
-- 💳 **Membership Plans** - Flexible pricing and subscription options
-- 📅 **Booking System** - Reserve classes and personal training sessions
-- 📱 **Responsive Design** - Optimized for all devices
-- 🎨 **Modern UI/UX** - Clean and engaging interface
-- ⚡ **Fast Performance** - Optimized React components
-- 🔐 **User Authentication** - Secure login and registration
+- Routes: `/`, `/about`, `/shop`, `/cart`, `/blog`, `/blog/:id`, `/faq`, `/contact`, plus a not-found page
+- Shop with category filter buttons over 18 products from `ShopData.js`
+- Cart with +/- per product, a total, and a "Checkout" button that opens an "Order Confirmed!" modal
+- Cart saved in `localStorage` under `cart`, so it survives a refresh
+- Contact form and a call-back modal form validated with Formik and Yup
+- Animated counters that start when they scroll into view (react-countup and react-intersection-observer)
+- Testimonial and logo sliders (react-slick), FAQ accordion, Google Maps embed on the contact page
+- Page and section animations with Framer Motion
+- Service worker and "Install app" button (`public/sw.js`, `public/pwa.js`), accessibility panel
 
-## Technology Stack
+## Tech stack
 
-- **React** - Frontend framework
-- **JavaScript** - Core programming language
-- **CSS3** - Styling and animations
-- **HTML5** - Markup structure
-- **React Router** - Navigation
+From [package.json](https://github.com/dawidolko/FitnessGym-Project-React/blob/main/package.json):
 
-## Project Structure
+- React 18, react-dom 18, react-scripts 5.0.1 (Create React App), react-router-dom 6
+- Sass 1.69, Framer Motion 10, Formik 2, Yup 1, react-slick with slick-carousel, react-countup, react-intersection-observer, react-icons 4
+- Dev: gh-pages 6, playwright-core (prerender step), sharp (image conversion)
 
-```
-FitnessGym-Project-React/
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── styles/
-│   └── assets/
-├── public/
-└── README.md
-```
+Fonts: Montserrat under the SIL Open Font License, see [CREDITS.md](https://github.com/dawidolko/FitnessGym-Project-React/blob/main/CREDITS.md). Code licence: MIT ([LICENSE](https://github.com/dawidolko/FitnessGym-Project-React/blob/main/LICENSE)).
 
-## Quick Start
+## Pages
 
-```bash
-# Clone repository
-git clone https://github.com/dawidolko/FitnessGym-Project-React.git
-
-# Navigate to project
-cd FitnessGym-Project-React
-
-# Install dependencies
-npm install
-
-# Run development server
-npm start
-
-# Build for production
-npm run build
-```
-
-## Author
-
-**Dawid Olko**
-- GitHub: https://github.com/dawidolko
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
+- [[Getting Started|Getting-Started]]
+- [[Architecture]]
+- [[Deployment]]
+- [[FAQ]]
+- [[Support]]
