@@ -20,9 +20,9 @@ The cart object is created for ids 1 to N the first time and then read back from
 
 No. The contact form resets and shows a message for two seconds, and "Checkout" opens an "Order Confirmed!" modal. There is no backend.
 
-### The README mentions react-scrollama, input masks and per-route scroll restoration.
+### Why are react-scrollama and react-input-mask in `package.json`?
 
-Those packages (`react-scrollama`, `react-input-mask`, `react-router-scroll-position`, `react-router-scroll-to-top`, and also `react-modal`, `react-spring`, `react-scroll-up`) are listed in `package.json`, but no file in `src/` imports them.
+They are left over from earlier versions. Those packages (`react-scrollama`, `react-input-mask`, `react-router-scroll-position`, `react-router-scroll-to-top`, and also `react-modal`, `react-spring`, `react-scroll-up`) are listed in `package.json`, but no file in `src/` imports them.
 
 ### `npm run optimize:images` skipped my image.
 
