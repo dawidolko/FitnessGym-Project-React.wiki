@@ -24,6 +24,8 @@ npm ci        # or npm install
 | `npm test` | `react-scripts test` (Jest); the repo has no test files |
 | `npm run eject` | Create React App eject (one-way) |
 
+<img src="https://raw.githubusercontent.com/dawidolko/FitnessGym-Project-React/main/docs/readme/mobile.webp" alt="FitnessGym on a phone" width="300">
+
 ## Lint
 
 No separate lint script. ESLint runs inside `react-scripts` with the `react-app` and `react-app/jest` configs from `package.json`.

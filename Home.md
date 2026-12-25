@@ -1,5 +1,7 @@
 # FitnessGym
 
+![FitnessGym: a picture of the project above a band with its logo, its name and fitnessgym.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/FitnessGym-Project-React/images/banner.jpg)
+
 FitnessGym is a demo gym website with a small shop, built with React 18, React Router 6 and Sass. It has seven pages, a blog with six articles, and a cart that is saved in `localStorage`. There is no backend; forms and checkout only show a confirmation.
 
 The production build is prerendered to static HTML for every route and published to GitHub Pages.
@@ -17,6 +19,8 @@ The production build is prerendered to static HTML for every route and published
 - Testimonial and logo sliders (react-slick), FAQ accordion, Google Maps embed on the contact page
 - Page and section animations with Framer Motion
 - Service worker and "Install app" button (`public/sw.js`, `public/pwa.js`), accessibility panel
+
+![FitnessGym on a desktop screen](https://raw.githubusercontent.com/dawidolko/FitnessGym-Project-React/main/docs/readme/desktop.webp)
 
 ## Tech stack
 
